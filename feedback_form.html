@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Submit Feedback</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Student Feedback Management System</h1>
+    </div>
+    <div class="main">
+        <h2>Submit Your Feedback</h2>
+        <p>Please fill in all the details below and click Submit.</p>
+        <form action="submit_feedback.php" method="post">
+            <label>Student Name:</label>
+            <input type="text" name="student_name" placeholder="Enter your name" required>
+            <label>Roll Number:</label>
+            <input type="text" name="roll_number" placeholder="Enter your roll number" required>
+            <label>Subject:</label>
+            <select name="subject">
+                <option value="Web Technology">Web Technology</option>
+                <option value="Database Management">Database Management</option>
+                <option value="Data Structures">Data Structures</option>
+                <option value="Operating Systems">Operating Systems</option>
+                <option value="Computer Networks">Computer Networks</option>
+            </select>
+            <label>Rating:</label>
+            <br>
+            <input type="radio" name="rating" value="1"> 1 - Very Poor &nbsp;
+            <input type="radio" name="rating" value="2"> 2 - Poor &nbsp;
+            <input type="radio" name="rating" value="3"> 3 - Average &nbsp;
+            <input type="radio" name="rating" value="4"> 4 - Good &nbsp;
+            <input type="radio" name="rating" value="5" checked> 5 - Excellent
+            <label>Comments:</label>
+            <textarea name="comments" rows="4" placeholder="Write your comments here..."></textarea>
+            <br><br>
+            <button type="submit" class="btn">Submit Feedback</button>
+            <button type="reset" class="btn">Clear Form</button>
+        </form>
+        <br>
+        <a href="index.html">← Back to Home</a>
+    </div>
+    <div class="footer">
+        <p>Student Feedback system</p>
+    </div>
+</body>
+</html>
